@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
@@ -95,3 +96,28 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+=======
+# Unified-app
+A React Native application featuring a home screen with a fading cat image, a form for user input, and a paginated list of random users fetched from an API. Includes a WebView screen to open URLs in an external browser, with smooth navigation and styled components for an enhanced user experience.
+
+Features :
+Animated cat image with fade effect
+User input form with name, email, and message fields
+Paginated list of random users from the Random User API
+WebView screen to open external URLs
+Responsive design with custom styles
+
+Usage :
+Enter your details in the form and submit to see a success alert.
+Navigate through the user list using pagination controls.
+Use the WebView screen to enter and open any URL in your browser.
+
+Technologies :
+React Native
+React Navigation
+Animated API
+
+
+
+Fetch API
+>>>>>>> ef4bb678a919941c4256602efea7722315c7b0d6
